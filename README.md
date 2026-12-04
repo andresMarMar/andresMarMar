@@ -1,49 +1,94 @@
 <div align="center">
-  <h2>Andrés Martínez | Full-Stack Web Developer</h2>
-  <p>Centrado en la creación de arquitecturas escalables y despliegue de infraestructura</p>
+
+`SYS // PROFILE · GRANADA, ES`
+
+# Andrés Martínez Martínez
+
+**Desarrollador Full-Stack & Multiplataforma** · Arquitectura Web, Automatización y Sistemas Escalables
+
+🔴 **Disponible** · Prácticas y puestos Junior DAM / Full-Stack · Proyectos freelance en Granada
+
+<br />
+
+[<kbd>&nbsp;&nbsp;▸ PORTFOLIO&nbsp;&nbsp;</kbd>](https://andresmarmar-portfolio.vercel.app/)&nbsp;&nbsp;[<kbd>&nbsp;&nbsp;▸ LINKEDIN&nbsp;&nbsp;</kbd>](https://www.linkedin.com/in/andres-mart%C3%ADnez-dev)&nbsp;&nbsp;[<kbd>&nbsp;&nbsp;▸ EMAIL&nbsp;&nbsp;</kbd>](mailto:andresmartinezmartinez2005@gmail.com)
+
 </div>
 
 ---
 
-### 🚀 Sobre mí
+## 🔴 01 · Perfil y Enfoque
 
-* 🟢 Actualmente en búsqueda activa de empleo / oportunidades.
-* 💻 Desarrollador de Aplicaciones Web centrado en la creación de arquitecturas escalables, lógica backend y despliegue de infraestructura.
-* 🎓 Graduado en Desarrollo de Aplicaciones Web (DAW).
+Desarrollador de software en **Granada, España**, orientado a construir aplicaciones web y multiplataforma mantenibles, lógica backend sólida y flujos de automatización conectados con procesos reales de negocio. Combino formación técnica en **DAW** y **DAM** con experiencia práctica en proyectos desplegados en producción.
 
-### 🛠️ Pila Tecnológica
+| Audiencia | Enfoque y aportación |
+| :--- | :--- |
+| **Empresas y equipos de software** | Prácticas y puestos **Junior DAM / Full-Stack**. Desarrollo de aplicaciones web y multiplataforma, arquitectura backend autoritativa, bases de datos relacionales y geoespaciales, y entornos reproducibles con Docker y Linux. |
+| **Clientes freelance en Granada y remoto** | Desarrollo web completo a medida, implementaciones **WordPress + ACF**, integración comercial con **HubSpot CRM**, automatización operativa con **Make.com** y gestión empresarial con **Odoo**. |
 
-**Backend y Base de Datos**
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+## 🔴 02 · Proyectos y Experiencia Destacados
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### `01` · El Barco — Juego Multijugador en Tiempo Real
 
-**Infraestructura y Nube**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+> **Demo:** [el-barco-game.vercel.app](https://el-barco-game.vercel.app/) &nbsp;·&nbsp; **Código:** [andresMarMar/el-barco-game](https://github.com/andresMarMar/el-barco-game)
 
-### 🔭 Proyectos Destacados
+- Multijugador en tiempo real con **baraja española de 40 cartas** y soporte **multimazo hasta 10 jugadores**.
+- Fases y mecánicas completas: **La Pirámide** de 5 filas, **Arena de Desempate** con volteo 3D y **Las 4 Pruebas**.
+- **Privacidad autoritativa en servidor** mediante estado filtrado por jugador (`miManoPrivada`, `permisosCliente`) para evitar exposición de información sensible en cliente.
+- **Acceso rápido por QR (`?room=XXXX`)** con gestión de **reconexión** ante desconexiones de sesión.
 
-* **[EduConect](https://andresmarmar-portfolio.vercel.app/)** — Ecosistema B2B para la gestión operativa en el sector educativo. Orquestación del ciclo de vida asistida por IA.
-* **Red de Directorios MVNO** — Desarrollo e implementación de lógica backend estructurada mediante campos personalizados avanzados (ACF) y despliegue de mapas interactivos dinámicos.
+### `02` · EduConect — Plataforma de Gestión de Prácticas FCT *(TFG)*
 
-### 📊 Estadísticas de GitHub
+> **Demo:** [educonect-app.web.app](https://educonect-app.web.app/) &nbsp;·&nbsp; **Código:** [andresMarMar/EduConect](https://github.com/andresMarMar/EduConect)
+
+- Trabajo de Fin de Grado concebido como plataforma digital de gestión de prácticas **FCT** sin papeles.
+- Conecta **centros educativos, empresas y alumnos** en un mismo entorno para centralizar coordinación, seguimiento y trazabilidad operativa.
+
+### `03` · Al Alba Mar Homes — Desarrollo Web y Automatización CRM
+
+> **Producción:** [alalbamarhomes.com](https://alalbamarhomes.com/)
+
+- Desarrollo web completo orientado al sector **inmobiliario y de gestión patrimonial en España**.
+- Automatización del embudo de captación y seguimiento comercial integrando **Make.com** y **HubSpot CRM**.
+
+### `04` · AIS Nova Nexus — Hubs Regionales MVNO *(Prácticas Full-Stack)*
+
+> **Despliegues:** [mvno-asia.com](https://mvno-asia.com) · [mvno-africa.com](https://mvno-africa.com) · [mvno-latam.com](https://mvno-latam.com) · [mvno-mena.com](https://mvno-mena.com)
+
+- Prácticas de **desarrollo web full-stack** construyendo y desplegando hubs regionales de conectividad móvil, operadores y reguladores.
+- Desarrollo y puesta en producción de plataformas internacionales estructuradas para los mercados de **Asia, África, LATAM y MENA**.
+
+## 🔴 03 · Stack Tecnológico
+
+| Capa | Tecnologías |
+| :--- | :--- |
+| **Backend** | `PHP` · `Symfony` · `Node.js` · `Python` |
+| **Frontend** | `JavaScript` · `TypeScript` · `React` |
+| **Multiplataforma** | `Java` · `Kotlin` |
+| **Bases de datos & GIS** | `SQL` · `MySQL` · `PostgreSQL` · `PostGIS` |
+| **CMS, CRM, ERP & Automatización** | `WordPress` · `ACF` · `Make.com` · `HubSpot CRM` · `Odoo` |
+| **Infraestructura & Entorno** | `Docker` · `Git` · `Linux / WSL 2` |
+
+## 🔴 04 · Formación
+
+| Estado | Titulación | Centro | Detalle |
+| :--- | :--- | :--- | :--- |
+| ⬛ `TERMINADO` | **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** | IES Politécnico Hermenegildo Lanz | Titulación completada |
+| 🔴 `EN PROCESO` | **2.º Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** | Escuela de Arte Granada | 1.º curso convalidado |
+
+## 🔴 05 · Contacto y Enlaces
+
+| Canal | Acceso |
+| :--- | :--- |
+| **Portfolio** | [andresmarmar-portfolio.vercel.app](https://andresmarmar-portfolio.vercel.app/) |
+| **GitHub** | [github.com/andresMarMar](https://github.com/andresMarMar) |
+| **LinkedIn** | [linkedin.com/in/andres-martínez-dev](https://www.linkedin.com/in/andres-mart%C3%ADnez-dev) |
+| **Email** | [andresmartinezmartinez2005@gmail.com](mailto:andresmartinezmartinez2005@gmail.com) |
+| **Ubicación** | Granada, España |
+
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=andresMarMar&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andresMarMar&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+<sub><code>ANDRÉS MARTÍNEZ MARTÍNEZ</code> &nbsp;·&nbsp; <code>GRANADA, ESPAÑA</code> &nbsp;·&nbsp; <code>FULL-STACK &amp; DAM</code></sub>
+
 </div>
-
-### 🌐 Contacto
-
-<a href="https://www.linkedin.com/in/andres-mart%C3%ADnez-dev">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:andresmartinezmartinez2005@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
